@@ -1,0 +1,18 @@
+{
+    "name": "mac/autofrista",
+    "autoload": {
+        "psr-4": {
+            "Mac\\Autofrista\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Faris Widhiarta",
+            "email": "fariswidhiarta123@gmail.com"
+        }
+    ],
+    "require": {
+        "banguncode/php-frista": "dev-main",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
